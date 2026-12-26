@@ -1,2 +1,2 @@
-# Evaluaci-n-final-Cl-nica-Aleph-
+# Evaluacion-final-Clinica-Aleph-
 Repositorio trabajo final 
