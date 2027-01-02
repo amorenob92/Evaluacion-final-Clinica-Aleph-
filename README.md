@@ -1,12 +1,12 @@
 # Clinica Aleph - P1 Esperas y brechas
 
-**Alan Moreno Bascur** - Evaluacion Final DIBA002
+Alan Moreno Bascur - Evaluacion Final 
 
 ## Pregunta
-Hay brechas de tiempo de espera entre previsiones y especialidades que merezcan intervencion?
+¿Hay brechas de tiempo de espera entre previsiones y especialidades que merezcan intervencion?
 
 ## Estructura
-- H1_exploracion.ipynb - Diccionario, hipotesis, 3+ graficos
+- H1_exploracion.ipynb - Diccionario, hipotesis,  graficos (3)
 - H2_analisis.ipynb - Limpieza documentada + analisis con evidencia
 - backend/ - API FastAPI sobre SQLite
 - frontend/ - Tablero React con Recharts
@@ -28,4 +28,4 @@ npm run dev
 Abrir http://localhost:5173
 
 ## Prompts de IA usados
-- Se utilizo Claude para orientacion en la estructura del
+- Se utilizo Claude para orientacion en la estructura del proyecto y revisión de errores en de compilación de codigo
